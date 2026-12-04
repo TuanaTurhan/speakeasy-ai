@@ -1,0 +1,61 @@
+id,model,meaning_score,fluency_score,comment
+1698,nllb,3,4,A da madde diyecegine madden demis o yuzdne daha dusuk verdim 
+1698,marian,4,5,A da madde diyecegine madden demis o yuzdne daha dusuk verdim 
+1900,nllb,3,4,A da ikinci cumle cevirilmemis ve ilk cumlede magara kelimesi eklenmis 
+1900,marian,5,5,A da ikinci cumle cevirilmemis ve ilk cumlede magara kelimesi eklenmis 
+1677,nllb,2,4,A da iki bocegin isminide yanlis cevirmisler  B de ise  tek bozegin ismini yanlis cevirmisler 
+1677,marian,4,5,A da iki bocegin isminide yanlis cevirmisler  B de ise  tek bozegin ismini yanlis cevirmisler 
+1767,marian,3,3,A ve B de  Aurora borealis çevirmemişler ama A da cumle  ilerleyisi b den farkli  
+1767,nllb,4,5,A ve B de  Aurora borealis çevirmemişler ama A da cumle  ilerleyisi b den farkli  
+1849,marian,4,5,A ve B de nerdeyse ayni ceviriyi yapmis o yuzden ayni puanlari verdim tek hata yazilmis demis ikiside cizilmis demeleri gerekiyor 
+1849,nllb,4,5,A ve B de nerdeyse ayni ceviriyi yapmis o yuzden ayni puanlari verdim tek hata yazilmis demis ikiside cizilmis demeleri gerekiyor 
+1726,nllb,3,5,a sadece ikinci cumleyi cevirmis b de ise ikinci cumle cok akiskan cevirilmemis 
+1726,marian,4,4,a sadece ikinci cumleyi cevirmis b de ise ikinci cumle cok akiskan cevirilmemis 
+1908,marian,5,5,
+1908,nllb,5,5,
+1880,nllb,5,5,
+1880,marian,5,5,
+1998,nllb,3,4,""" feet with scales "" dogru ikiside cevirmemis ama genel cumle cevirisi bakimindan b daha iyi"
+1998,marian,4,5,""" feet with scales "" dogru ikiside cevirmemis ama genel cumle cevirisi bakimindan b daha iyi"
+1884,marian,5,4,
+1884,nllb,4,5,
+1993,marian,4,5,ismlendirilmis onuncu firtinasi yerine a  onuncu dlandirilmis ve b de direk rakam olarak vermis 
+1993,nllb,4,4,ismlendirilmis onuncu firtinasi yerine a  onuncu dlandirilmis ve b de direk rakam olarak vermis 
+1872,marian,4,5,a da III koymamis cevirinin icine 
+1872,nllb,5,5,a da III koymamis cevirinin icine 
+1813,marian,4,5,Her ikiside ayni hatayi yaparak neyin yarisi oldugunu belirtmemisler 
+1813,nllb,4,5,Her ikiside ayni hatayi yaparak neyin yarisi oldugunu belirtmemisler 
+1868,marian,4,4,A da kişinin taninmayan bir birey haline gelir cumlesi eksik ceviriye eklenmemis 
+1868,nllb,5,5,A da kişinin taninmayan bir birey haline gelir cumlesi eksik ceviriye eklenmemis 
+1745,nllb,3,3,"a da "" icinde ki sey ve  cazibe kelimsei dogru cevrilmemis ve cumle okurkende anlam bakimindan cok karisik durruyor "
+1745,marian,5,5,"a da "" icinde ki sey ve  cazibe kelimsei dogru cevrilmemis ve cumle okurkende anlam bakimindan cok karisik durruyor "
+1935,nllb,3,5, A da ilk cumle cevirilmemis ve eksik cevrilmis 
+1935,marian,5,5, A da ilk cumle cevirilmemis ve eksik cevrilmis 
+1717,nllb,3,4,A ve b de ikiside ayni hatalari yapmislar 
+1717,marian,3,4,A ve b de ikiside ayni hatalari yapmislar 
+1914,nllb,3,4,a daki eksik ilk kelime sayi ile cevrilmis ve genetik havuzu atlanmis ve cevirisi genel olarak dogru ve anlamli durmuyor 
+1914,marian,5,5,a daki eksik ilk kelime sayi ile cevrilmis ve genetik havuzu atlanmis ve cevirisi genel olarak dogru ve anlamli durmuyor 
+1890,nllb,3,4,a daki ceviride anlam olarak cumlede ve kelimede kayma bulunmakta ayrica b de sadace bir kelimede (devasa) yanlis cevirildigi icin 4 verdim
+1890,marian,4,5,a daki ceviride anlam olarak cumlede ve kelimede kayma bulunmakta ayrica b de sadace bir kelimede (devasa) yanlis cevirildigi icin 4 verdim
+1913,nllb,2,5,a da sadece ilk cume vear ve gerisini hic cevirmemis bile ama ilk cumle anlamali cevirildigi icin 5 verdim b de ise bazi kelimeler anlami farkli sekilde cevirildigi icin 4 ama okurken anlamli oldugu icinde 5 
+1913,marian,4,5,a da sadece ilk cume vear ve gerisini hic cevirmemis bile ama ilk cumle anlamali cevirildigi icin 5 verdim b de ise bazi kelimeler anlami farkli sekilde cevirildigi icin 4 ama okurken anlamli oldugu icinde 5 
+1821,marian,3,5,a da iki kelime  iliski diyecegine korelasyon ve bilim insanlari diyecegi yerde adamlari demis ma b guzel ve anlamli 
+1821,nllb,5,5,a da iki kelime  iliski diyecegine korelasyon ve bilim insanlari diyecegi yerde adamlari demis ma b guzel ve anlamli 
+1860,marian,5,5,
+1860,nllb,5,5,
+1714,nllb,3,5,ikiside bazi kelimelerin yanlanlamli kelimelereini secerek ilerlemis 
+1714,marian,3,5,ikiside bazi kelimelerin yanlanlamli kelimelereini secerek ilerlemis 
+1780,marian,4,5,b ye ozellikle 3 vermemim neden i a dan farkli olarak  nefes egzersizi degil solunum egzersizi dedigi icin
+1780,nllb,3,5,b ye ozellikle 3 vermemim neden i a dan farkli olarak  nefes egzersizi degil solunum egzersizi dedigi icin
+1731,marian,4,5,A cok daha iyi bir ceviri saglamis b nin kullandigi kelimeler hem tam anlama saglamiyor hemde guncel hayatta kullanilmiyor 
+1731,nllb,3,3,A cok daha iyi bir ceviri saglamis b nin kullandigi kelimeler hem tam anlama saglamiyor hemde guncel hayatta kullanilmiyor 
+1783,nllb,4,4,A  ve B de ayni yer iki kez tekrarlanmis orada tekrar kar firtinalari degil kar yagislari olmasi gerekiyordu  
+1783,marian,4,4,A  ve B de ayni yer iki kez tekrarlanmis orada tekrar kar firtinalari degil kar yagislari olmasi gerekiyordu  
+1733,marian,5,4, a da ceviri dogru ama anlam okurken kaymis gozukuyor 
+1733,nllb,5,5, a da ceviri dogru ama anlam okurken kaymis gozukuyor 
+1857,nllb,4,5,a da anlam bakimindan yine farkli kelimeler secilmis ama b de direk kelime kaymasi var  yani bir kelimeyi atlamis 
+1857,marian,4,4,a da anlam bakimindan yine farkli kelimeler secilmis ama b de direk kelime kaymasi var  yani bir kelimeyi atlamis 
+1891,nllb,2,4,a da anlam kaymasi ve eksik ceviri var ama acevirdigi sey anlamli ama cumlenin tam anlamini vermiyor b de de baska kelimeler kullanilmis ama ceviri anlami ile tutuyor
+1891,marian,4,5,a da anlam kaymasi ve eksik ceviri var ama acevirdigi sey anlamli ama cumlenin tam anlamini vermiyor b de de baska kelimeler kullanilmis ama ceviri anlami ile tutuyor
+1846,nllb,4,5,a da boyut demis ama o en - boy olacak 
+1846,marian,5,5,a da boyut demis ama o en - boy olacak 
